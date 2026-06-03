@@ -1,4 +1,4 @@
-# Hey there! 👋
+# Greetings! 👋
 
 I'm **Priya Darshini**, an MCA graduate and aspiring Data Engineer.
 
